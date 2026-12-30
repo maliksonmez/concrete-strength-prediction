@@ -4,6 +4,10 @@
 
 Term project for **END3975 Artificial Intelligence and Expert Systems**, Department of Industrial Engineering, Yıldız Technical University (Fall 2026), Group GR3.
 
+**Team (Group GR3):** Altay Erdal · Ömer Malik Sönmez · Osman Çetin · Elif Ulusoy
+
+📊 **Presentation:** [presentation/Concrete_Strength_GR3_presentation.pdf](presentation/Concrete_Strength_GR3_presentation.pdf)
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maliksonmez/concrete-strength-prediction/blob/main/notebooks/concrete_strength_prediction.ipynb)
 
 ---
@@ -108,6 +112,8 @@ The key finding: strength rises quickly in the first weeks and then levels off. 
 ├── notebooks/
 │   └── concrete_strength_prediction.ipynb     # full analysis, Stages 1–4, with outputs
 ├── figures/                                   # key figures used in this README and in the presentation
+├── presentation/
+│   └── Concrete_Strength_GR3_presentation.pdf # final presentation slides (15 slides)
 ├── requirements.txt
 └── README.md
 ```
