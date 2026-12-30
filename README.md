@@ -115,6 +115,7 @@ The key finding: strength rises quickly in the first weeks and then levels off. 
 ├── presentation/
 │   └── Concrete_Strength_GR3_presentation.pdf # final presentation slides (15 slides)
 ├── requirements.txt
+├── LICENSE
 └── README.md
 ```
 
@@ -134,3 +135,6 @@ A full run takes about 3 minutes, because several hundred cross-validated models
 
 ## Reference
 Yeh, I-C. (1998). *Modeling of strength of high-performance concrete using artificial neural networks.* Cement and Concrete Research, 28(12), 1797–1808. Dataset: UCI Machine Learning Repository, *Concrete Compressive Strength*.
+
+## License
+The code in this repository is released under the [MIT License](LICENSE). The dataset is not covered by this license: it is based on the UCI *Concrete Compressive Strength* dataset (CC BY 4.0); see [Data](#data).
